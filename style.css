@@ -8,12 +8,22 @@ body {
     font-style: normal;
 }
 
+nav{
+    width: 120px;
+}
+
 .navbutton {
     background-color: #FFCC00;
+    width: 120px;
+    height: 25px;
+    padding: 5px;
 }
 
 footer {
-    background-color: black
+    background-color: black;
+    text-align: center;
+    width: 200px;
+    height: 25px;
 }
 
 /* unvisit link */
