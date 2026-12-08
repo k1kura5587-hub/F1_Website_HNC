@@ -9,8 +9,15 @@ body {
 }
 
 nav{
-    width: 120px;
+    background-color: #E4002B;
+    width: 150px;
+    border-style: groove;
 }
+.centregroup{
+    margin-left: auto;
+    margin-right: auto;
+}
+
 
 .navbutton {
     background-color: #FFCC00;
@@ -22,6 +29,10 @@ nav{
     border-style: solid;
     border-color: #E4002B;
     border-radius: 10px;
+    
+    margin: 5px;
+    
+    display: inline-block;
 }
 
 footer {
