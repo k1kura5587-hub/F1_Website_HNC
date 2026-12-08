@@ -17,6 +17,11 @@ nav{
     width: 120px;
     height: 25px;
     padding: 5px;
+    
+    border-width: 1px;
+    border-style: solid;
+    border-color: #E4002B;
+    border-radius: 10px;
 }
 
 footer {
